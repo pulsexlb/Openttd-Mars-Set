@@ -1,0 +1,350 @@
+##grflangid 0x01
+##plural 0
+
+STR_GRF_NAME                 :OpenGFX Mars Set Pack {VERSION}
+STR_GRF_DESCRIPTION          :Packed from https://github.com/Gadg8eer/OpenGFX-Mars-reHabs-Late-Start
+STR_GRF_URL                  :http://dev.openttdcoop.org/projects/opengfx-mars-tracksandtrains
+
+# ============================================================
+# MarsTrains - Tracks and Trains
+# ============================================================
+
+
+STR_NAME_RAIL_GG             :Ground train guides
+STR_NAME_RAIL_GG_TOOLBAR     :Ground train guide construction
+STR_NAME_RAIL_GG_MENU        :Ground train guide construction
+STR_NAME_RAIL_GG_AUTOREPLACE :Ground train vehicles
+STR_NAME_RAIL_GG_NEW_ENGINE  :Ground train
+
+STR_NAME_RAIL_MONO           :Monorail
+STR_NAME_RAIL_MONO_TOOLBAR   :Monorail construction
+STR_NAME_RAIL_MONO_MENU      :Monorail construction
+STR_NAME_RAIL_MONO_AUTOREPLACE:Monorail vehicles
+STR_NAME_RAIL_MONO_NEW_ENGINE:Monorail
+
+STR_NAME_RAIL_MGLV           :Maglev
+STR_NAME_RAIL_MGLV_TOOLBAR   :Maglev construction
+STR_NAME_RAIL_MGLV_MENU      :Maglev construction
+STR_NAME_RAIL_MGLV_AUTOREPLACE:Maglev vehicles
+STR_NAME_RAIL_MGLV_NEW_ENGINE:Maglev
+
+STR_NAME_GDGR_ENGINE_1       :Grundingworth 'T600' (Biofuel)
+STR_NAME_GDGR_ENGINE_2       :Argyre Coop Hauler (Biofuel)
+STR_NAME_GDGR_ENGINE_3       :HellasWorks 'TM1' (Biofuel)
+STR_NAME_GDGR_ENGINE_4       :Turnkey Stag (Biofuel)
+STR_NAME_GDGR_ENGINE_5       :Grundingworth 'T1700i' (Biofuel)
+STR_NAME_GDGR_ENGINE_6       :HellasWorks 'B3x' (Fuel Cell)
+STR_NAME_GDGR_ENGINE_7       :Aclid. Eng. Grunt (Fuel Cell)
+STR_NAME_GDGR_ENGINE_8       :HellasWorks 'B4x' (Biofuel)
+STR_NAME_GDGR_ENGINE_9       :Argyre Coop 'GGT1' (Fuel Cell)
+STR_NAME_GDGR_ENGINE_10      :Turnkey Groundhog (Fuel Cell)
+
+STR_NAME_GGTRAIN_CARRIAGE_PAX    :Colonist carriage (pressurised)
+STR_NAME_GGTRAIN_CARRIAGE_PCONT  :Container carriage (pressurised)
+STR_NAME_GGTRAIN_CARRIAGE_CONT   :Container carriage
+STR_NAME_GGTRAIN_CARRIAGE_CHEM   :Chemical tanker
+STR_NAME_GGTRAIN_CARRIAGE_WATER  :Water tanker
+STR_NAME_GGTRAIN_CARRIAGE_GAS    :Compressed gas tanker
+STR_NAME_GGTRAIN_CARRIAGE_BULK1  :Bulk waggon
+STR_NAME_GGTRAIN_CARRIAGE_BULK2  :Bulk waggon (high capacity)
+
+STR_NAME_MONO_ENGINE_1       :Turnkey 'A1' (Biofuel)
+STR_NAME_MONO_ENGINE_2       :MKS Mod0 (Electric)
+STR_NAME_MONO_ENGINE_3       :HellasWorks GripX (Electric)
+STR_NAME_MONO_ENGINE_4       :Aclid. Eng. 'A9' (Electric)
+STR_NAME_MONO_ENGINE_5       :Turnkey 156 (Electric)
+STR_NAME_MONO_ENGINE_6       :MKS pKX (Biofuel)
+STR_NAME_MONO_ENGINE_7       :Argyre Coop 'R2' (Fuel Cell)
+STR_NAME_MONO_ENGINE_8       :HellasWorks NRx2 (Biofuel)
+STR_NAME_MONO_ENGINE_9       :HellasWorks 8000 (Fuel Cell)
+STR_NAME_MONO_ENGINE_10      :Argyre Coop HST (Fuel Cell)
+
+STR_NAME_MONORAIL_CARRIAGE_PAX   :Colonist carriage (pressurised)
+STR_NAME_MONORAIL_CARRIAGE_PCONT :Container carriage (pressurised)
+STR_NAME_MONORAIL_CARRIAGE_CONT  :Container carriage
+STR_NAME_MONORAIL_CARRIAGE_CHEM  :Chemical tanker
+STR_NAME_MONORAIL_CARRIAGE_WATER :Water tanker
+STR_NAME_MONORAIL_CARRIAGE_GAS   :Compressed gas tanker
+STR_NAME_MONORAIL_CARRIAGE_BULK1 :Bulk waggon
+
+STR_NAME_MGLV_ENGINE_1       :HellasWorks 'A1' (Electric)
+STR_NAME_MGLV_ENGINE_2       :Acild. Eng. 'Lev' (Electric)
+STR_NAME_MGLV_ENGINE_3       :MKS '2A' (Biofuel)
+STR_NAME_MGLV_ENGINE_4       :HellasWorks 300 (Electric)
+STR_NAME_MGLV_ENGINE_5       :Acild. Eng. '24' (Biofuel)
+STR_NAME_MGLV_ENGINE_6       :Argyre Coop MkIX (Biofuel)
+STR_NAME_MGLV_ENGINE_7       :MKS Mod1 (Electric)
+STR_NAME_MGLV_ENGINE_8       :HellasWorks Px2 (Biofuel)
+STR_NAME_MGLV_ENGINE_9       :MKS Millenial (Fuel Cell)
+STR_NAME_MGLV_ENGINE_10      :Argyre Coop Express (Electric)
+STR_NAME_MGLV_ENGINE_11      :HellasWorks Andromeda (Fuel Cell)
+
+STR_NAME_MAGLEV_CARRIAGE_PAX    :Colonist carriage (pressurised)
+STR_NAME_MAGLEV_CARRIAGE_PCONT  :Container carriage (pressurised)
+STR_NAME_MAGLEV_CARRIAGE_CONT   :Container carriage
+STR_NAME_MAGLEV_CARRIAGE_CHEM   :Chemical tanker
+STR_NAME_MAGLEV_CARRIAGE_WATER  :Water tanker
+STR_NAME_MAGLEV_CARRIAGE_GAS    :Compressed gas tanker
+STR_NAME_MAGLEV_CARRIAGE_BULK1 :Bulk waggon
+
+
+# ============================================================
+# MarsRoad - Rovers and Roads
+# ============================================================
+
+STR_NAME_Passenger_1         :HellasWorks Passenger Rover
+STR_NAME_Passenger_2         :Turnkey Passenger Rover
+STR_NAME_Passenger_3         :Aclid. Eng. Passenger Rover
+STR_NAME_Passenger_4         :HellasWorks Passenger Rover
+STR_NAME_Passenger_5         :Argyre Coop Passenger Rover
+
+STR_NAME_PressurisedCargo_1  :Turnkey Cargo Rover (pressurised)
+STR_NAME_PressurisedCargo_2  :Grundingworth Cargo Rover (pressurised)
+STR_NAME_PressurisedCargo_3  :Aclid. Eng. Cargo Rover (pressurised)
+STR_NAME_PressurisedCargo_4  :HellasWorks Cargo Rover (pressurised)
+STR_NAME_PressurisedCargo_5  :Grundingworth Cargo Rover (pressurised)
+
+STR_NAME_Cargo_1             :Argyre Coop Cargo Rover
+STR_NAME_Cargo_2             :Aclid. Eng. Cargo Rover
+STR_NAME_Cargo_3             :Turnkey Cargo Rover
+STR_NAME_Cargo_4             :TKD Cargo Rover
+STR_NAME_Cargo_5             :Aclid. Eng. Cargo Rover
+
+STR_NAME_Chemicals_1         :Grundingworth Chemicals Tanker
+STR_NAME_Chemicals_2         :HellasWorks Chemicals Tanker
+STR_NAME_Chemicals_3         :Turnkey Chemicals Tanker
+STR_NAME_Chemicals_4         :Argyre Coop Chemicals Tanker
+STR_NAME_Chemicals_5         :TKD Chemicals Tanker
+
+STR_NAME_Water_1             :HellasWorks Water Tanker
+STR_NAME_Water_2             :Aclid. Eng. Water Tanker
+STR_NAME_Water_3             :Grundingworth Water Tanker
+STR_NAME_Water_4             :Argyre Coop Water Tanker
+STR_NAME_Water_5             :Turnkey Water Tanker
+
+STR_NAME_CompressedGas_1     :HellasWorks Compressed Gas Tanker
+STR_NAME_CompressedGas_2     :Aclid. Eng. Compressed Gas Tanker
+STR_NAME_CompressedGas_3     :Argyre Coop Compressed Gas Tanker
+STR_NAME_CompressedGas_4     :HellasWorks Compressed Gas Tanker
+STR_NAME_CompressedGas_5     :TKD Compressed Gas Tanker
+
+STR_NAME_Bulk_1              :Grundingworth Bulk Rover
+STR_NAME_Bulk_2              :TKD Bulk Rover
+STR_NAME_Bulk_3              :HellasWorks Bulk Rover
+STR_NAME_Bulk_4              :Argyre Coop Bulk Rover
+STR_NAME_Bulk_5              :Turnkey Bulk Rover
+
+
+# ============================================================
+# opengfx-mars-aircraft - Aircraft
+# ============================================================
+
+STR_NAME_DIRI_1              :Kelling K9
+STR_NAME_DIRI_2              :HellasWorks 'DX1'
+STR_NAME_DIRI_3              :Kelling K11
+STR_NAME_DIRI_4              :Aeolis Air 'He'
+STR_NAME_DIRI_5              :TharsisAero Swan
+STR_NAME_DIRI_6              :Kelling KA1
+STR_NAME_DIRI_7              :Aeolis Air 'H2'
+STR_NAME_DIRI_8              :HellasWorks 'D3x'
+STR_NAME_DIRI_9              :Aeolis Air 'H2X'
+
+STR_NAME_AERO_1              :TharsisAero Petrel
+STR_NAME_AERO_2              :HellasWorks 'D3xi'
+STR_NAME_AERO_3              :Argyre Coop HydroA
+STR_NAME_AERO_4              :TharsisAero Albatros
+
+STR_NAME_RPLA_1              :FFP Orbitus
+STR_NAME_RPLA_2              :HellasWorks 'RSi'
+STR_NAME_RPLA_3              :Aeolis Air 'N2H4'
+STR_NAME_RPLA_4              :HellasWorks 'RSii'
+STR_NAME_RPLA_5              :FFP Supra
+STR_NAME_RPLA_6              :TharsisAero Falcon
+
+STR_NAME_VTBA_1              :TharsisAero Hummingbird
+STR_NAME_VTBA_2              :HellasWorks 'H1'
+STR_NAME_VTBA_3              :HellasWorks 'Hx1'
+STR_NAME_VTBA_4              :TharsisAero Tern
+STR_NAME_VTBA_5              :Aeolis Air VTOL 'He'
+
+STR_NAME_QUAD_6              :HellasWorks 'QXa'
+STR_NAME_QUAD_7              :TharsisAero Nightjar
+STR_NAME_QUAD_8              :Aeolis Air VTOL 'H2'
+STR_NAME_QUAD_9              :TharsisAero Kestrel
+
+
+# ============================================================
+# MarsHouse - Houses/Habitats
+# ============================================================
+
+STR_GRF_NAME_HOUSES          :OpenGFX Mars Habitats Patched {VERSION}
+STR_NAME_HABITAT             :Habitat
+STR_NAME_LARGE_HABITAT        :Large habitat
+STR_NAME_TALL_HABITAT         :Tall habitat
+STR_NAME_TOWER_HABITAT        :Tower habitat
+STR_NAME_LUXURY_TOWER_HABITAT :Luxury tower habitat
+STR_NAME_PARK                 :Park
+STR_NAME_TALL_PARK            :Tall park
+
+
+# ============================================================
+# MarsInd-Late-Start - Industries
+# ============================================================
+
+STR_GRF_NAME_INDUSTRIES      :OpenGFX Mars Industries Patched {VERSION}
+STR_GRF_URL_INDUSTRIES       :http://dev.openttdcoop.org/projects/opengfx-mars-industries
+
+STR_AIR_MINE_NAME            :Air Mine
+STR_AQUIFER_PUMP_NAME        :Aquifer Pump
+STR_CHEMICAL_FACTORY_NAME    :Chemical Factory
+STR_ELECTROLYSIS_PLANT_NAME  :Electrolysis Plant
+STR_FARM_NAME                :Farm
+STR_FUSION_PLANT_NAME        :Fusion Power Plant
+STR_GOODS_FACTORY_NAME       :Goods Factory
+STR_ICE_MINE_NAME            :Ice Mine
+STR_METAL_WORKS_NAME         :Metal Works
+STR_ORE_MINE_NAME            :Ore Mine
+STR_REGOLITH_MINE_NAME       :Regolith Mine
+STR_REGOLITH_PROCESSING_NAME :Regolith Processing
+STR_TERRAFORMING_PLANT_NAME  :Terraforming Plant
+STR_LIFE_SUPPORT_NAME        :Life Support Centre
+
+# Cargo type names
+STR_COLONISTS_TYPE_NAME      :Colonists
+STR_COMMUTERS_TYPE_NAME      :Commuters
+STR_NITROGEN_TYPE_NAME       :Nitrogen
+STR_OXYGEN_TYPE_NAME         :Oxygen
+STR_HYDROGEN_TYPE_NAME       :Hydrogen
+STR_CHEMICALS_TYPE_NAME      :Chemicals
+STR_MIXED_ORED_TYPE_NAME     :Mixed Ores
+STR_ORGANICS_TYPE_NAME       :Organics
+STR_FERTILISER_TYPE_NAME     :Fertiliser
+STR_PLASTICS_TYPE_NAME       :Plastics
+STR_COMPONENTS_TYPE_NAME     :Components
+STR_FOOD_TYPE_NAME           :Food
+STR_GOOD_TYPE_NAME           :Goods
+STR_MACHINERY_TYPE_NAME      :Machinery
+STR_WATER_TYPE_NAME          :Water
+STR_REGOLITH_TYPE_NAME        :Regolith
+
+# Cargo unit names
+STR_COLONISTS_UNIT_NAME      :Colonist
+STR_COMMUTERS_UNIT_NAME      :Commuter
+STR_NITROGEN_UNIT_NAME       :Nitrogen
+STR_OXYGEN_UNIT_NAME         :Oxygen
+STR_HYDROGEN_UNIT_NAME       :Hydrogen
+STR_CHEMICALS_UNIT_NAME      :Chemicals
+STR_MIXED_ORED_UNIT_NAME     :Mixed Ore
+STR_ORGANICS_UNIT_NAME       :Organics
+STR_FERTILISER_UNIT_NAME     :Fertiliser
+STR_PLASTICS_UNIT_NAME       :Plastics
+STR_COMPONENTS_UNIT_NAME     :Component
+STR_FOOD_UNIT_NAME           :Food
+STR_GOOD_UNIT_NAME           :Good
+STR_MACHINERY_UNIT_NAME      :Machine
+STR_WATER_UNIT_NAME          :Water
+STR_REGOLITH_UNIT_NAME       :Regolith
+
+# Short cargo names ('units')
+STR_COLONISTS_UNITS_CARGO    :colonist
+STR_COMMUTERS_UNITS_CARGO    :commuter
+STR_NITROGEN_UNITS_CARGO     :liter
+STR_OXYGEN_UNITS_CARGO       :liter
+STR_HYDROGEN_UNITS_CARGO     :liter
+STR_CHEMICALS_UNITS_CARGO    :liter
+STR_MIXED_ORED_UNITS_CARGO   :tonne
+STR_ORGANICS_UNITS_CARGO     :tonne
+STR_FERTILISER_UNITS_CARGO   :liter
+STR_PLASTICS_UNITS_CARGO     :liter
+STR_COMPONENTS_UNITS_CARGO   :item
+STR_FOOD_UNITS_CARGO         :tonne
+STR_GOOD_UNITS_CARGO         :item
+STR_MACHINERY_UNITS_CARGO    :item
+STR_WATER_UNITS_CARGO        :liter
+STR_REGOLITH_UNITS_CARGO     :tonne
+
+# Long cargo names
+STR_COLONISTS_LONG_CARGO     :{COMMA} colonist{P "" s}
+STR_COMMUTERS_LONG_CARGO     :{COMMA} commuter{P "" s}
+STR_NITROGEN_LONG_CARGO      :{COMMA} liter{P "" s} of nitrogen
+STR_OXYGEN_LONG_CARGO        :{COMMA} liter{P "" s} of oxygen
+STR_HYDROGEN_LONG_CARGO      :{COMMA} liter{P "" s} of hydrogen
+STR_CHEMICALS_LONG_CARGO     :{COMMA} liter{P "" s} of chemicals
+STR_MIXED_ORED_LONG_CARGO    :{COMMA} tonne{P "" s} of mixed ores
+STR_ORGANICS_LONG_CARGO      :{COMMA} tonne{P "" s} of organics
+STR_FERTILISER_LONG_CARGO    :{COMMA} liter{P "" s} of fertiliser
+STR_PLASTICS_LONG_CARGO      :{COMMA} liter{P "" s} of plastic
+STR_COMPONENTS_LONG_CARGO    :{COMMA} component{P "" s}
+STR_FOOD_LONG_CARGO          :{COMMA} tonne{P "" s} of food
+STR_GOOD_LONG_CARGO          :{COMMA} item{P "" s} of goods
+STR_MACHINERY_LONG_CARGO     :{COMMA} machine{P "" s}
+STR_WATER_LONG_CARGO         :{COMMA} liter{P "" s} of water
+STR_REGOLITH_LONG_CARGO      :{COMMA} tonne{P "" s} of regolith
+
+# Two letter cargo abbreviations
+STR_COLONISTS_ABBREVIATION   :{TINYFONT}CL
+STR_COMMUTERS_ABBREVIATION   :{TINYFONT}PS
+STR_NITROGEN_ABBREVIATION    :{TINYFONT}N2
+STR_OXYGEN_ABBREVIATION      :{TINYFONT}O2
+STR_HYDROGEN_ABBREVIATION    :{TINYFONT}H2
+STR_CHEMICALS_ABBREVIATION   :{TINYFONT}CH
+STR_MIXED_ORED_ABBREVIATION  :{TINYFONT}MO
+STR_ORGANICS_ABBREVIATION    :{TINYFONT}OG
+STR_FERTILISER_ABBREVIATION  :{TINYFONT}FT
+STR_PLASTICS_ABBREVIATION    :{TINYFONT}PL
+STR_COMPONENTS_ABBREVIATION  :{TINYFONT}CP
+STR_FOOD_ABBREVIATION        :{TINYFONT}FD
+STR_GOOD_ABBREVIATION        :{TINYFONT}GD
+STR_MACHINERY_ABBREVIATION    :{TINYFONT}MC
+STR_WATER_ABBREVIATION       :{TINYFONT}WT
+STR_REGOLITH_ABBREVIATION    :{TINYFONT}RL
+
+STR_TOWN                     :{STRING}
+STR_STATION                  :{STRING}, {STRING}
+STR_AIR_MINE_STATION_NAME    :Air Mine
+STR_AQUIFER_PUMP_STATION_NAME:Pumping Station
+STR_FARM_STATION_NAME        :Farm
+STR_ELECTROLYSIS_PLANT_STATION_NAME:Water Plant
+STR_CHEMICAL_FACTORY_STATION_NAME:Chemicals
+STR_FUSION_PLANT_STATION_NAME:Power Station
+STR_GOODS_FACTORY_STATION_NAME:Goods Factory
+STR_ICE_MINE_STATION_NAME    :Ice Mine
+STR_METAL_WORKS_STATION_NAME :Metalworks
+STR_ORE_MINE_STATION_NAME    :Mine
+STR_TERRAFORMING_PLANT_STATION_NAME:Terraforming
+STR_REGOLITH_PROCESSING_STATION_NAME:Processing
+STR_REGOLITH_MINE_STATION_NAME:Regolith Mine
+STR_LIFE_SUPPORT_STATION_NAME:Life Support
+
+
+# ============================================================
+# MarsLand - Landscape
+# ============================================================
+
+STR_GRF_NAME_LANDSCAPE       :ReFix: OpenGFX Mars Landscape {VERSION}
+STR_GRF_URL_LANDSCAPE        :http://dev.openttdcoop.org/projects/opengfx-mars-landscape
+
+
+# ============================================================
+# MarsObj - Objects
+# ============================================================
+
+STR_GRF_NAME_OBJECTS         :OpenGFX Mars Objects {VERSION}
+
+STR_NAME_MARSHOUSES          :OpenGFX Mars
+
+STR_NAME_AIRMINE             :Air Mine
+STR_NAME_AQUIFER             :Aquifer Pump
+STR_NAME_CHEMISTRY           :Chemical Factory
+STR_NAME_ELECTROLYSIS        :Electrolysis Plant
+STR_NAME_FARM                :Farm
+STR_NAME_FUSION              :Fusion Power Plant
+STR_NAME_GOOD                :Goods Factory
+STR_NAME_ICE                 :Ice Mine
+STR_NAME_LIFESUPPORT         :Life Support Centre
+STR_NAME_METAL               :Metal Works
+STR_NAME_ORE                 :Ore Mine
+STR_NAME_REG                 :Regolith Mine
+STR_NAME_REGP                :Regolith Processing
+STR_NAME_TERR                :Terraforming Plant
+STR_NAME_STOCK               :Stockpiles

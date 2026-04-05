@@ -1,0 +1,92 @@
+//  OpenGFX Mars All-in-One
+//  Combined NewGRF for OpenTTD Martian Environment
+//
+//  This program is free software; you can redistribute it and/or modify
+//  it under the terms of the GNU General Public License as published by
+//  the Free Software Foundation; either version 2 of the License, or
+//  (at your option) any later version.
+//
+//  This program is distributed in the hope that it will be useful,
+//  but WITHOUT ANY WARRANTY; without even the implied warranty of
+//  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+//  GNU General Public License for more details.
+//
+//  You should have received a copy of the GNU General Public License along
+//  with this program; if not, write to the Free Software Foundation, Inc.,
+//  51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+
+// NewGRF definition
+grf {
+    grfid: "OGMA";
+    name: string(STR_GRF_NAME);
+    desc: string(STR_GRF_DESCRIPTION);
+    url: string(STR_GRF_URL);
+    version: 1;
+    min_compatible_version: 1;
+}
+
+// Include shared cargo table
+#include "graphics/common_nml/cargo_table.pnml"
+
+// ============================================================
+// Mars Trains - Tracks and Trains
+// ============================================================
+
+// Rail type translation table
+railtypetable {
+    RAIL,   // Standard rail
+    GDGR,   // Guided ground trains
+    MONO,   // Monorail
+    MGLV    // Maglev
+}
+
+// Include MarsTrains
+#include "src/trains/ogfx-mars-trains.pnml"
+
+
+// ============================================================
+// Mars Road - Rovers and Roads
+// ============================================================
+
+// Include MarsRoad
+#include "src/road/ogfx-mars-rv.pnml"
+
+
+// ============================================================
+// Mars Aircraft
+// ============================================================
+
+// Include Aircraft
+#include "src/aircraft/ogfx-mars-aircraft.pnml"
+
+
+// ============================================================
+// Mars Houses
+// ============================================================
+
+// Include MarsHouse
+#include "src/houses/ogfx-mars-houses.pnml"
+
+
+// ============================================================
+// Mars Industries
+// ============================================================
+
+// Include Industries
+#include "src/industries/ogfx-mars-industries.pnml"
+
+
+// ============================================================
+// Mars Landscape
+// ============================================================
+
+// Include Landscape
+#include "src/landscape/ogfx-mars-landscape.pnml"
+
+
+// ============================================================
+// Mars Objects
+// ============================================================
+
+// Include Objects
+#include "src/objects/ogfx-mars-obj.pnml"

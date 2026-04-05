@@ -1,0 +1,349 @@
+##grflangid 0x56
+##plural 0
+
+
+STR_GRF_NAME                 :OpenGFX 火星包总集 {VERSION}
+STR_GRF_DESCRIPTION          :通过https://github.com/Gadg8eer/OpenGFX-Mars-reHabs-Late-Start包装
+STR_GRF_URL                  :http://dev.openttdcoop.org/projects/opengfx-mars-tracksandtrains
+
+# ============================================================
+# MarsTrains - 轨道与火车
+# ============================================================
+STR_NAME_RAIL_GG             :导轨
+STR_NAME_RAIL_GG_TOOLBAR     :导轨建设
+STR_NAME_RAIL_GG_MENU        :导轨建设
+STR_NAME_RAIL_GG_AUTOREPLACE :导轨列车
+STR_NAME_RAIL_GG_NEW_ENGINE  :导轨列车
+
+STR_NAME_RAIL_MONO           :单轨
+STR_NAME_RAIL_MONO_TOOLBAR   :单轨建设
+STR_NAME_RAIL_MONO_MENU      :单轨建设
+STR_NAME_RAIL_MONO_AUTOREPLACE:单轨列车
+STR_NAME_RAIL_MONO_NEW_ENGINE:单轨列车
+
+STR_NAME_RAIL_MGLV           :磁悬浮
+STR_NAME_RAIL_MGLV_TOOLBAR   :磁悬浮建设
+STR_NAME_RAIL_MGLV_MENU      :磁悬浮建设
+STR_NAME_RAIL_MGLV_AUTOREPLACE:磁悬浮列车
+STR_NAME_RAIL_MGLV_NEW_ENGINE:磁悬浮列车
+
+STR_NAME_GDGR_ENGINE_1       :Grundingworth 'T600' (生物燃料)
+STR_NAME_GDGR_ENGINE_2       :Argyre Coop Hauler (生物燃料)
+STR_NAME_GDGR_ENGINE_3       :HellasWorks 'TM1' (生物燃料)
+STR_NAME_GDGR_ENGINE_4       :Turnkey Stag (生物燃料)
+STR_NAME_GDGR_ENGINE_5       :Grundingworth 'T1700i' (生物燃料)
+STR_NAME_GDGR_ENGINE_6       :HellasWorks 'B3x' (燃料电池)
+STR_NAME_GDGR_ENGINE_7       :Aclid. Eng. Grunt (燃料电池)
+STR_NAME_GDGR_ENGINE_8       :HellasWorks 'B4x' (生物燃料)
+STR_NAME_GDGR_ENGINE_9       :Argyre Coop 'GGT1' (燃料电池)
+STR_NAME_GDGR_ENGINE_10      :Turnkey Groundhog (燃料电池)
+
+STR_NAME_GGTRAIN_CARRIAGE_PAX    :殖民者车厢（加压）
+STR_NAME_GGTRAIN_CARRIAGE_PCONT  :集装箱车厢（加压）
+STR_NAME_GGTRAIN_CARRIAGE_CONT   :集装箱车厢
+STR_NAME_GGTRAIN_CARRIAGE_CHEM   :化学罐车
+STR_NAME_GGTRAIN_CARRIAGE_WATER  :水罐车
+STR_NAME_GGTRAIN_CARRIAGE_GAS    :压缩气体罐车
+STR_NAME_GGTRAIN_CARRIAGE_BULK1  :散货车厢
+STR_NAME_GGTRAIN_CARRIAGE_BULK2  :散货车厢（高容量）
+
+STR_NAME_MONO_ENGINE_1       :Turnkey 'A1' (生物燃料)
+STR_NAME_MONO_ENGINE_2       :MKS Mod0 (电力)
+STR_NAME_MONO_ENGINE_3       :HellasWorks GripX (电力)
+STR_NAME_MONO_ENGINE_4       :Aclid. Eng. 'A9' (电力)
+STR_NAME_MONO_ENGINE_5       :Turnkey 156 (电力)
+STR_NAME_MONO_ENGINE_6       :MKS pKX (生物燃料)
+STR_NAME_MONO_ENGINE_7       :Argyre Coop 'R2' (燃料电池)
+STR_NAME_MONO_ENGINE_8       :HellasWorks NRx2 (生物燃料)
+STR_NAME_MONO_ENGINE_9       :HellasWorks 8000 (燃料电池)
+STR_NAME_MONO_ENGINE_10      :Argyre Coop HST (燃料电池)
+
+STR_NAME_MONORAIL_CARRIAGE_PAX   :殖民者车厢（加压）
+STR_NAME_MONORAIL_CARRIAGE_PCONT :集装箱车厢（加压）
+STR_NAME_MONORAIL_CARRIAGE_CONT  :集装箱车厢
+STR_NAME_MONORAIL_CARRIAGE_CHEM  :化学罐车
+STR_NAME_MONORAIL_CARRIAGE_WATER :水罐车
+STR_NAME_MONORAIL_CARRIAGE_GAS   :压缩气体罐车
+STR_NAME_MONORAIL_CARRIAGE_BULK1 :散货车厢
+
+STR_NAME_MGLV_ENGINE_1       :HellasWorks 'A1' (电力)
+STR_NAME_MGLV_ENGINE_2       :Acild. Eng. 'Lev' (电力)
+STR_NAME_MGLV_ENGINE_3       :MKS '2A' (生物燃料)
+STR_NAME_MGLV_ENGINE_4       :HellasWorks 300 (电力)
+STR_NAME_MGLV_ENGINE_5       :Acild. Eng. '24' (生物燃料)
+STR_NAME_MGLV_ENGINE_6       :Argyre Coop MkIX (生物燃料)
+STR_NAME_MGLV_ENGINE_7       :MKS Mod1 (电力)
+STR_NAME_MGLV_ENGINE_8       :HellasWorks Px2 (生物燃料)
+STR_NAME_MGLV_ENGINE_9       :MKS Millenial (燃料电池)
+STR_NAME_MGLV_ENGINE_10      :Argyre Coop Express (电力)
+STR_NAME_MGLV_ENGINE_11      :HellasWorks Andromeda (燃料电池)
+
+STR_NAME_MAGLEV_CARRIAGE_PAX    :殖民者车厢（加压）
+STR_NAME_MAGLEV_CARRIAGE_PCONT  :集装箱车厢（加压）
+STR_NAME_MAGLEV_CARRIAGE_CONT   :集装箱车厢
+STR_NAME_MAGLEV_CARRIAGE_CHEM   :化学罐车
+STR_NAME_MAGLEV_CARRIAGE_WATER  :水罐车
+STR_NAME_MAGLEV_CARRIAGE_GAS    :压缩气体罐车
+STR_NAME_MAGLEV_CARRIAGE_BULK1 :散货车厢
+
+
+# ============================================================
+# MarsRoad - 漫游车与公路
+# ============================================================
+
+STR_NAME_Passenger_1         :HellasWorks 旅客漫游车
+STR_NAME_Passenger_2         :Turnkey 旅客漫游车
+STR_NAME_Passenger_3         :Aclid. Eng. 旅客漫游车
+STR_NAME_Passenger_4         :HellasWorks 旅客漫游车
+STR_NAME_Passenger_5         :Argyre Coop 旅客漫游车
+
+STR_NAME_PressurisedCargo_1  :Turnkey 货运漫游车（加压）
+STR_NAME_PressurisedCargo_2  :Grundingworth 货运漫游车（加压）
+STR_NAME_PressurisedCargo_3  :Aclid. Eng. 货运漫游车（加压）
+STR_NAME_PressurisedCargo_4  :HellasWorks 货运漫游车（加压）
+STR_NAME_PressurisedCargo_5  :Grundingworth 货运漫游车（加压）
+
+STR_NAME_Cargo_1             :Argyre Coop 货运漫游车
+STR_NAME_Cargo_2             :Aclid. Eng. 货运漫游车
+STR_NAME_Cargo_3             :Turnkey 货运漫游车
+STR_NAME_Cargo_4             :TKD 货运漫游车
+STR_NAME_Cargo_5             :Aclid. Eng. 货运漫游车
+
+STR_NAME_Chemicals_1         :Grundingworth 化学品罐车
+STR_NAME_Chemicals_2         :HellasWorks 化学品罐车
+STR_NAME_Chemicals_3         :Turnkey 化学品罐车
+STR_NAME_Chemicals_4         :Argyre Coop 化学品罐车
+STR_NAME_Chemicals_5         :TKD 化学品罐车
+
+STR_NAME_Water_1             :HellasWorks 水罐车
+STR_NAME_Water_2             :Aclid. Eng. 水罐车
+STR_NAME_Water_3             :Grundingworth 水罐车
+STR_NAME_Water_4             :Argyre Coop 水罐车
+STR_NAME_Water_5             :Turnkey 水罐车
+
+STR_NAME_CompressedGas_1     :HellasWorks 压缩气体罐车
+STR_NAME_CompressedGas_2     :Aclid. Eng. 压缩气体罐车
+STR_NAME_CompressedGas_3     :Argyre Coop 压缩气体罐车
+STR_NAME_CompressedGas_4     :HellasWorks 压缩气体罐车
+STR_NAME_CompressedGas_5     :TKD 压缩气体罐车
+
+STR_NAME_Bulk_1              :Grundingworth 散货漫游车
+STR_NAME_Bulk_2              :TKD 散货漫游车
+STR_NAME_Bulk_3              :HellasWorks 散货漫游车
+STR_NAME_Bulk_4              :Argyre Coop 散货漫游车
+STR_NAME_Bulk_5              :Turnkey 散货漫游车
+
+
+# ============================================================
+# opengfx-mars-aircraft - 飞机
+# ============================================================
+
+STR_NAME_DIRI_1              :Kelling K9
+STR_NAME_DIRI_2              :HellasWorks 'DX1'
+STR_NAME_DIRI_3              :Kelling K11
+STR_NAME_DIRI_4              :Aeolis Air 'He'
+STR_NAME_DIRI_5              :TharsisAero 天鹅
+STR_NAME_DIRI_6              :Kelling KA1
+STR_NAME_DIRI_7              :Aeolis Air 'H2'
+STR_NAME_DIRI_8              :HellasWorks 'D3x'
+STR_NAME_DIRI_9              :Aeolis Air 'H2X'
+
+STR_NAME_AERO_1              :TharsisAero 燕鸥
+STR_NAME_AERO_2              :HellasWorks 'D3xi'
+STR_NAME_AERO_3              :Argyre Coop HydroA
+STR_NAME_AERO_4              :TharsisAero 信天翁
+
+STR_NAME_RPLA_1              :FFP 轨道号
+STR_NAME_RPLA_2              :HellasWorks 'RSi'
+STR_NAME_RPLA_3              :Aeolis Air 'N2H4'
+STR_NAME_RPLA_4              :HellasWorks 'RSii'
+STR_NAME_RPLA_5              :FFP 超音速
+STR_NAME_RPLA_6              :TharsisAero 猎鹰
+
+STR_NAME_VTBA_1              :TharsisAero 蜂鸟
+STR_NAME_VTBA_2              :HellasWorks 'H1'
+STR_NAME_VTBA_3              :HellasWorks 'Hx1'
+STR_NAME_VTBA_4              :TharsisAero 燕鸥
+STR_NAME_VTBA_5              :Aeolis Air VTOL 'He'
+
+STR_NAME_QUAD_6              :HellasWorks 'QXa'
+STR_NAME_QUAD_7              :TharsisAero 夜鹰
+STR_NAME_QUAD_8              :Aeolis Air VTOL 'H2'
+STR_NAME_QUAD_9              :TharsisAero 茶隼
+
+
+# ============================================================
+# MarsHouse - 房屋/栖境
+# ============================================================
+
+STR_GRF_NAME_HOUSES          :OpenGFX 火星栖境套件{VERSION}
+STR_NAME_HABITAT             :住宅
+STR_NAME_LARGE_HABITAT        :摩天大楼
+STR_NAME_TALL_HABITAT         :高楼
+STR_NAME_TOWER_HABITAT        :塔楼
+STR_NAME_LUXURY_TOWER_HABITAT :豪华大楼
+STR_NAME_PARK                 :停车场
+STR_NAME_TALL_PARK            :大型停车场
+
+
+# ============================================================
+# MarsInd-Late-Start - 工业设施
+# ============================================================
+
+STR_GRF_NAME_INDUSTRIES      :OpenGFX 火星工业设施补丁版{VERSION}
+STR_GRF_URL_INDUSTRIES       :http://dev.openttdcoop.org/projects/opengfx-mars-industries
+
+STR_AIR_MINE_NAME            :空气矿井
+STR_AQUIFER_PUMP_NAME        :含水层泵站
+STR_CHEMICAL_FACTORY_NAME    :化工厂
+STR_ELECTROLYSIS_PLANT_NAME  :电解工厂
+STR_FARM_NAME                :农场
+STR_FUSION_PLANT_NAME        :核聚变电站
+STR_GOODS_FACTORY_NAME       :商品工厂
+STR_ICE_MINE_NAME            :冰矿井
+STR_METAL_WORKS_NAME         :金属熔炼厂
+STR_ORE_MINE_NAME            :矿石矿井
+STR_REGOLITH_MINE_NAME       :表岩屑矿井
+STR_REGOLITH_PROCESSING_NAME :表岩屑加工
+STR_TERRAFORMING_PLANT_NAME  :地形改造厂
+STR_LIFE_SUPPORT_NAME        :生命维持中心
+
+# 货物类型名称
+STR_COLONISTS_TYPE_NAME      :移民
+STR_COMMUTERS_TYPE_NAME      :通勤者
+STR_NITROGEN_TYPE_NAME       :氮气
+STR_OXYGEN_TYPE_NAME         :氧气
+STR_HYDROGEN_TYPE_NAME       :氢气
+STR_CHEMICALS_TYPE_NAME      :化学制品
+STR_MIXED_ORED_TYPE_NAME     :混合矿石
+STR_ORGANICS_TYPE_NAME       :有机物
+STR_FERTILISER_TYPE_NAME     :化肥
+STR_PLASTICS_TYPE_NAME       :塑料
+STR_COMPONENTS_TYPE_NAME     :组件
+STR_FOOD_TYPE_NAME           :食物
+STR_GOOD_TYPE_NAME           :商品
+STR_MACHINERY_TYPE_NAME      :机械
+STR_WATER_TYPE_NAME          :水
+STR_REGOLITH_TYPE_NAME        :表岩屑
+
+# 货物单位名称
+STR_COLONISTS_UNIT_NAME      :移民
+STR_COMMUTERS_UNIT_NAME      :通勤者
+STR_NITROGEN_UNIT_NAME       :氮气
+STR_OXYGEN_UNIT_NAME         :氧气
+STR_HYDROGEN_UNIT_NAME       :氢气
+STR_CHEMICALS_UNIT_NAME      :化学制品
+STR_MIXED_ORED_UNIT_NAME     :混合矿石
+STR_ORGANICS_UNIT_NAME       :有机物
+STR_FERTILISER_UNIT_NAME     :化肥
+STR_PLASTICS_UNIT_NAME       :塑料
+STR_COMPONENTS_UNIT_NAME     :组件
+STR_FOOD_UNIT_NAME           :食物
+STR_GOOD_UNIT_NAME           :商品
+STR_MACHINERY_UNIT_NAME      :机械
+STR_WATER_UNIT_NAME          :水
+STR_REGOLITH_UNIT_NAME       :表岩屑
+
+# 货物简称
+STR_COLONISTS_UNITS_CARGO    :人
+STR_COMMUTERS_UNITS_CARGO    :人
+STR_NITROGEN_UNITS_CARGO     :升
+STR_OXYGEN_UNITS_CARGO       :升
+STR_HYDROGEN_UNITS_CARGO     :升
+STR_CHEMICALS_UNITS_CARGO    :升
+STR_MIXED_ORED_UNITS_CARGO   :吨
+STR_ORGANICS_UNITS_CARGO     :吨
+STR_FERTILISER_UNITS_CARGO   :升
+STR_PLASTICS_UNITS_CARGO     :升
+STR_COMPONENTS_UNITS_CARGO   :件
+STR_FOOD_UNITS_CARGO         :吨
+STR_GOOD_UNITS_CARGO         :件
+STR_MACHINERY_UNITS_CARGO    :件
+STR_WATER_UNITS_CARGO        :升
+STR_REGOLITH_UNITS_CARGO     :吨
+
+# 货物全称
+STR_COLONISTS_LONG_CARGO     :{COMMA} 名移民
+STR_COMMUTERS_LONG_CARGO     :{COMMA} 名通勤者
+STR_NITROGEN_LONG_CARGO      :{COMMA} 升氮气
+STR_OXYGEN_LONG_CARGO        :{COMMA} 升氧气
+STR_HYDROGEN_LONG_CARGO      :{COMMA} 升氢气
+STR_CHEMICALS_LONG_CARGO     :{COMMA} 升化学制品
+STR_MIXED_ORED_LONG_CARGO    :{COMMA} 吨混合矿石
+STR_ORGANICS_LONG_CARGO      :{COMMA} 吨有机物
+STR_FERTILISER_LONG_CARGO    :{COMMA} 升化肥
+STR_PLASTICS_LONG_CARGO      :{COMMA} 升塑料
+STR_COMPONENTS_LONG_CARGO    :{COMMA} 件组件
+STR_FOOD_LONG_CARGO          :{COMMA} 吨食物
+STR_GOOD_LONG_CARGO          :{COMMA} 件商品
+STR_MACHINERY_LONG_CARGO     :{COMMA} 台机械
+STR_WATER_LONG_CARGO         :{COMMA} 升水
+STR_REGOLITH_LONG_CARGO      :{COMMA} 吨表岩屑
+
+# 货物双字母缩写
+STR_COLONISTS_ABBREVIATION   :{TINYFONT}CL
+STR_COMMUTERS_ABBREVIATION   :{TINYFONT}PS
+STR_NITROGEN_ABBREVIATION    :{TINYFONT}N2
+STR_OXYGEN_ABBREVIATION      :{TINYFONT}O2
+STR_HYDROGEN_ABBREVIATION    :{TINYFONT}H2
+STR_CHEMICALS_ABBREVIATION   :{TINYFONT}CH
+STR_MIXED_ORED_ABBREVIATION  :{TINYFONT}MO
+STR_ORGANICS_ABBREVIATION    :{TINYFONT}OG
+STR_FERTILISER_ABBREVIATION  :{TINYFONT}FT
+STR_PLASTICS_ABBREVIATION    :{TINYFONT}PL
+STR_COMPONENTS_ABBREVIATION  :{TINYFONT}CP
+STR_FOOD_ABBREVIATION        :{TINYFONT}FD
+STR_GOOD_ABBREVIATION        :{TINYFONT}GD
+STR_MACHINERY_ABBREVIATION    :{TINYFONT}MC
+STR_WATER_ABBREVIATION       :{TINYFONT}WT
+STR_REGOLITH_ABBREVIATION    :{TINYFONT}RL
+
+STR_TOWN                     :{STRING}
+STR_STATION                  :{STRING}, {STRING}
+STR_AIR_MINE_STATION_NAME    :空气矿井
+STR_AQUIFER_PUMP_STATION_NAME:泵站
+STR_FARM_STATION_NAME        :农场
+STR_ELECTROLYSIS_PLANT_STATION_NAME:水电解厂
+STR_CHEMICAL_FACTORY_STATION_NAME:化工厂
+STR_FUSION_PLANT_STATION_NAME:电站
+STR_GOODS_FACTORY_STATION_NAME:商品工厂
+STR_ICE_MINE_STATION_NAME    :冰矿井
+STR_METAL_WORKS_STATION_NAME :金属熔炼厂
+STR_ORE_MINE_STATION_NAME    :矿井
+STR_TERRAFORMING_PLANT_STATION_NAME:地形改造
+STR_REGOLITH_PROCESSING_STATION_NAME:加工站
+STR_REGOLITH_MINE_STATION_NAME:表岩屑矿井
+STR_LIFE_SUPPORT_STATION_NAME:生命维持
+
+
+# ============================================================
+# MarsLand - 地形
+# ============================================================
+
+STR_GRF_NAME_LANDSCAPE       :ReFix: OpenGFX 火星地形{VERSION}
+STR_GRF_URL_LANDSCAPE        :http://dev.openttdcoop.org/projects/opengfx-mars-landscape
+
+
+# ============================================================
+# MarsObj - 物体
+# ============================================================
+
+STR_GRF_NAME_OBJECTS         :OpenGFX 火星物体{VERSION}
+
+STR_NAME_MARSHOUSES          :OpenGFX 火星
+
+STR_NAME_AIRMINE             :空气矿井
+STR_NAME_AQUIFER             :含水层泵站
+STR_NAME_CHEMISTRY           :化工厂
+STR_NAME_ELECTROLYSIS        :电解工厂
+STR_NAME_FARM                :农场
+STR_NAME_FUSION              :核聚变电站
+STR_NAME_GOOD                :商品工厂
+STR_NAME_ICE                 :冰矿井
+STR_NAME_LIFESUPPORT         :生命维持中心
+STR_NAME_METAL               :金属熔炼厂
+STR_NAME_ORE                 :矿石矿井
+STR_NAME_REG                 :表岩屑矿井
+STR_NAME_REGP                :表岩屑加工
+STR_NAME_TERR                :地形改造厂
+STR_NAME_STOCK               :库存设施
