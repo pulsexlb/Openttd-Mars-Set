@@ -1,0 +1,4 @@
+##grflangid 0x56
+STR_GRF_NAME                                                    :ReFix: OpenGFX 火星地形{VERSION}
+STR_GRF_DESCRIPTION                                             :{ORANGE}火星地形{}火星环境的地形元素{}{BLACK}绘图: {SILVER}Zephyris{}{BLACK}编程: {SILVER}Alberth{SILVER}, {SILVER}planetmaker{SILVER}, 和 {SILVER}Zephyris{}{BLACK}补丁修复: {SILVER} Erato{}{BLACK}对齐修复: {SILVER} Gadg8eer
+STR_GRF_URL                                                     :http://dev.openttdcoop.org/projects/opengfx-mars-landscape

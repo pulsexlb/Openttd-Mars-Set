@@ -1,0 +1,128 @@
+##grflangid 0x56
+##plural 0
+
+STR_GRF_NAME                          :OpenGFX 火星工业设施补丁版{VERSION}
+STR_GRF_DESCRIPTION                   :{ORANGE}火星工业设施{}火星环境的工业设施{}{BLACK}绘图: {SILVER}Zephyris{}{BLACK}编程: {SILVER}Alberth{SILVER}, {SILVER}planetmaker{SILVER}, 和 {SILVER}Zephyris{}{BLACK}补丁修复: {SILVER} Erato
+STR_GRF_URL                           :http://dev.openttdcoop.org/projects/opengfx-mars-industries
+
+STR_AIR_MINE_NAME                     :空气矿井
+STR_AQUIFER_PUMP_NAME                 :含水层泵站
+STR_CHEMICAL_FACTORY_NAME             :化工厂
+STR_ELECTROLYSIS_PLANT_NAME           :电解工厂
+STR_FARM_NAME                         :农场
+STR_FUSION_PLANT_NAME                 :核聚变电站
+STR_GOODS_FACTORY_NAME                :商品工厂
+STR_ICE_MINE_NAME                     :冰矿井
+STR_METAL_WORKS_NAME                  :金属熔炼厂
+STR_ORE_MINE_NAME                     :矿石矿井
+STR_REGOLITH_MINE_NAME                :表岩屑矿井
+STR_REGOLITH_PROCESSING_NAME          :表岩屑加工
+STR_TERRAFORMING_PLANT_NAME           :地形改造厂
+STR_LIFE_SUPPORT_NAME                 :生命维持中心
+
+#Cargo type name
+STR_COLONISTS_TYPE_NAME               :殖民者
+STR_COMMUTERS_TYPE_NAME               :通勤者
+STR_NITROGEN_TYPE_NAME                :氮气
+STR_OXYGEN_TYPE_NAME                  :氧气
+STR_HYDROGEN_TYPE_NAME                :氢气
+STR_CHEMICALS_TYPE_NAME               :化学制品
+STR_MIXED_ORED_TYPE_NAME              :混合矿石
+STR_ORGANICS_TYPE_NAME                :有机物
+STR_FERTILISER_TYPE_NAME              :化肥
+STR_PLASTICS_TYPE_NAME                :塑料
+STR_COMPONENTS_TYPE_NAME              :组件
+STR_FOOD_TYPE_NAME                    :食物
+STR_GOOD_TYPE_NAME                    :商品
+STR_MACHINERY_TYPE_NAME               :机械
+STR_WATER_TYPE_NAME                   :水
+STR_REGOLITH_TYPE_NAME                :表岩屑
+
+# Cargo unit name
+STR_COLONISTS_UNIT_NAME               :殖民者
+STR_COMMUTERS_UNIT_NAME               :通勤者
+STR_NITROGEN_UNIT_NAME                :氮气
+STR_OXYGEN_UNIT_NAME                  :氧气
+STR_HYDROGEN_UNIT_NAME                :氢气
+STR_CHEMICALS_UNIT_NAME               :化学制品
+STR_MIXED_ORED_UNIT_NAME              :混合矿石
+STR_ORGANICS_UNIT_NAME                :有机物
+STR_FERTILISER_UNIT_NAME              :化肥
+STR_PLASTICS_UNIT_NAME                :塑料
+STR_COMPONENTS_UNIT_NAME              :组件
+STR_FOOD_UNIT_NAME                    :食物
+STR_GOOD_UNIT_NAME                    :商品
+STR_MACHINERY_UNIT_NAME               :机械
+STR_WATER_UNIT_NAME                   :水
+STR_REGOLITH_UNIT_NAME                :表岩屑
+
+# Short cargo name ('units')
+STR_COLONISTS_UNITS_CARGO             :人
+STR_COMMUTERS_UNITS_CARGO             :人
+STR_NITROGEN_UNITS_CARGO              :升
+STR_OXYGEN_UNITS_CARGO                :升
+STR_HYDROGEN_UNITS_CARGO              :升
+STR_CHEMICALS_UNITS_CARGO             :升
+STR_MIXED_ORED_UNITS_CARGO            :吨
+STR_ORGANICS_UNITS_CARGO              :吨
+STR_FERTILISER_UNITS_CARGO            :升
+STR_PLASTICS_UNITS_CARGO              :升
+STR_COMPONENTS_UNITS_CARGO            :件
+STR_FOOD_UNITS_CARGO                  :吨
+STR_GOOD_UNITS_CARGO                  :件
+STR_MACHINERY_UNITS_CARGO             :件
+STR_WATER_UNITS_CARGO                 :升
+STR_REGOLITH_UNITS_CARGO              :吨
+
+# Long cargo name
+STR_COLONISTS_LONG_CARGO              :{COMMA} 名殖民者
+STR_COMMUTERS_LONG_CARGO              :{COMMA} 名通勤者
+STR_NITROGEN_LONG_CARGO               :{COMMA} 升氮气
+STR_OXYGEN_LONG_CARGO                 :{COMMA} 升氧气
+STR_HYDROGEN_LONG_CARGO               :{COMMA} 升氢气
+STR_CHEMICALS_LONG_CARGO              :{COMMA} 升化学制品
+STR_MIXED_ORED_LONG_CARGO             :{COMMA} 吨混合矿石
+STR_ORGANICS_LONG_CARGO               :{COMMA} 吨有机物
+STR_FERTILISER_LONG_CARGO             :{COMMA} 升化肥
+STR_PLASTICS_LONG_CARGO               :{COMMA} 升塑料
+STR_COMPONENTS_LONG_CARGO             :{COMMA} 件组件
+STR_FOOD_LONG_CARGO                   :{COMMA} 吨食物
+STR_GOOD_LONG_CARGO                   :{COMMA} 件商品
+STR_MACHINERY_LONG_CARGO              :{COMMA} 台机械
+STR_WATER_LONG_CARGO                  :{COMMA} 升水
+STR_REGOLITH_LONG_CARGO               :{COMMA} 吨表岩屑
+
+# Two letter cargo abbreviation
+STR_COLONISTS_ABBREVIATION            :{TINYFONT}CL
+STR_COMMUTERS_ABBREVIATION            :{TINYFONT}PS
+STR_NITROGEN_ABBREVIATION             :{TINYFONT}N2
+STR_OXYGEN_ABBREVIATION               :{TINYFONT}O2
+STR_HYDROGEN_ABBREVIATION             :{TINYFONT}H2
+STR_CHEMICALS_ABBREVIATION            :{TINYFONT}CH
+STR_MIXED_ORED_ABBREVIATION           :{TINYFONT}MO
+STR_ORGANICS_ABBREVIATION             :{TINYFONT}OG
+STR_FERTILISER_ABBREVIATION           :{TINYFONT}FT
+STR_PLASTICS_ABBREVIATION             :{TINYFONT}PL
+STR_COMPONENTS_ABBREVIATION           :{TINYFONT}CP
+STR_FOOD_ABBREVIATION                 :{TINYFONT}FD
+STR_GOOD_ABBREVIATION                 :{TINYFONT}GD
+STR_MACHINERY_ABBREVIATION            :{TINYFONT}MC
+STR_WATER_ABBREVIATION                :{TINYFONT}WT
+STR_REGOLITH_ABBREVIATION             :{TINYFONT}RL
+
+STR_TOWN                              :{STRING}
+STR_STATION                           :{STRING}, {STRING}
+STR_AIR_MINE_STATION_NAME             :空气矿井
+STR_AQUIFER_PUMP_STATION_NAME         :泵站
+STR_FARM_STATION_NAME                 :农场
+STR_ELECTROLYSIS_PLANT_STATION_NAME   :水电解厂
+STR_CHEMICAL_FACTORY_STATION_NAME     :化工厂
+STR_FUSION_PLANT_STATION_NAME         :电站
+STR_GOODS_FACTORY_STATION_NAME        :商品工厂
+STR_ICE_MINE_STATION_NAME             :冰矿井
+STR_METAL_WORKS_STATION_NAME           :金属熔炼厂
+STR_ORE_MINE_STATION_NAME             :矿井
+STR_TERRAFORMING_PLANT_STATION_NAME   :地形改造
+STR_REGOLITH_PROCESSING_STATION_NAME  :加工站
+STR_REGOLITH_MINE_STATION_NAME        :表岩屑矿井
+STR_LIFE_SUPPORT_STATION_NAME         :生命维持

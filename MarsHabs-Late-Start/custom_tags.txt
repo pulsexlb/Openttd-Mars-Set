@@ -1,0 +1,6 @@
+VERSION        :1.1
+VERSION_STRING :1.1
+TITLE          :OpenHabs - OpenGFX Mars Habitats: Late Start
+FILENAME       :ogfx-mars-houses-fixed.grf
+REPO_HASH      :
+NEWGRF_VERSION :11

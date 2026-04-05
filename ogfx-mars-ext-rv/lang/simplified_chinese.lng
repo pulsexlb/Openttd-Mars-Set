@@ -1,0 +1,10 @@
+##grflangid 0x56
+# 这是简体中文语言文件
+
+# GRF 名称和描述定义
+STR_GRF_NAME				:OpenGFX 火星扩展漫游车 r2
+STR_GRF_DESCRIPTION			:OpenGFX 火星的额外公路车辆{}{COPYRIGHT}2014 Twyster{}许可证: GPL v2
+
+# 载具名称
+STR_NAME_GTR10				:AetherWorks GTR-10 货运半履带车
+STR_NAME_LIOX				:Comet Industries "LiOX" 罐车履带车

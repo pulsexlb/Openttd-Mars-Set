@@ -1,0 +1,40 @@
+##grflangid 0x56
+STR_GRF_NAME							:OpenGFX 火星漫游车与公路{VERSION}
+STR_GRF_DESCRIPTION						:{ORANGE}火星漫游车与公路{}火星环境的漫游车和公路{}{BLACK}绘图: {SILVER}Zephyris{}{BLACK}编程: {SILVER}Zephyris
+STR_GRF_URL							:http://dev.openttdcoop.org/projects/opengfx-mars-roversandroads
+
+STR_NAME_Passenger_1			:HellasWorks 旅客漫游车
+STR_NAME_Passenger_2			:Turnkey 旅客漫游车
+STR_NAME_Passenger_3			:Aclid. Eng. 旅客漫游车
+STR_NAME_Passenger_4			:HellasWorks 旅客漫游车
+STR_NAME_Passenger_5			:Argyre Coop 旅客漫游车
+STR_NAME_PressurisedCargo_1			:Turnkey 货运漫游车（加压）
+STR_NAME_PressurisedCargo_2			:Grundingworth 货运漫游车（加压）
+STR_NAME_PressurisedCargo_3			:Aclid. Eng. 货运漫游车（加压）
+STR_NAME_PressurisedCargo_4			:HellasWorks 货运漫游车（加压）
+STR_NAME_PressurisedCargo_5			:Grundingworth 货运漫游车（加压）
+STR_NAME_Cargo_1			:Argyre Coop 货运漫游车
+STR_NAME_Cargo_2			:Aclid. Eng. 货运漫游车
+STR_NAME_Cargo_3			:Turnkey 货运漫游车
+STR_NAME_Cargo_4			:TKD 货运漫游车
+STR_NAME_Cargo_5			:Aclid. Eng. 货运漫游车
+STR_NAME_Chemicals_1			:Grundingworth 化学品罐车
+STR_NAME_Chemicals_2			:HellasWorks 化学品罐车
+STR_NAME_Chemicals_3			:Turnkey 化学品罐车
+STR_NAME_Chemicals_4			:Argyre Coop 化学品罐车
+STR_NAME_Chemicals_5			:TKD 化学品罐车
+STR_NAME_Water_1			:HellasWorks 水罐车
+STR_NAME_Water_2			:Aclid. Eng. 水罐车
+STR_NAME_Water_3			:Grundingworth 水罐车
+STR_NAME_Water_4			:Argyre Coop 水罐车
+STR_NAME_Water_5			:Turnkey 水罐车
+STR_NAME_CompressedGas_1			:HellasWorks 压缩气体罐车
+STR_NAME_CompressedGas_2			:Aclid. Eng. 压缩气体罐车
+STR_NAME_CompressedGas_3			:Argyre Coop 压缩气体罐车
+STR_NAME_CompressedGas_4			:HellasWorks 压缩气体罐车
+STR_NAME_CompressedGas_5			:TKD 压缩气体罐车
+STR_NAME_Bulk_1			:Grundingworth 散货漫游车
+STR_NAME_Bulk_2			:TKD 散货漫游车
+STR_NAME_Bulk_3			:HellasWorks 散货漫游车
+STR_NAME_Bulk_4			:Argyre Coop 散货漫游车
+STR_NAME_Bulk_5			:Turnkey 散货漫游车

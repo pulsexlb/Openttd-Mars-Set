@@ -1,0 +1,6 @@
+VERSION        :noRev
+VERSION_STRING :noRev
+TITLE          :OpenGFX Mars Aircraft noRev
+FILENAME       :ogfx-mars-aircraft.grf
+REPO_HASH      :
+NEWGRF_VERSION :0

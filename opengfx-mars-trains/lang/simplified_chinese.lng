@@ -1,0 +1,81 @@
+##grflangid 0x56
+STR_GRF_NAME							:OpenGFX 火星轨道与火车 - reMOD 延迟启动{VERSION}
+STR_GRF_DESCRIPTION						:{ORANGE}火星轨道与火车{}火星环境的轨道和火车{}{BLACK}绘图: {SILVER}Zephyris{}{BLACK}编程: {SILVER}Zephyris
+STR_GRF_URL							:http://dev.openttdcoop.org/projects/opengfx-mars-tracksandtrains
+
+STR_NAME_RAIL_GG						:导轨
+STR_NAME_RAIL_GG_TOOLBAR					:导轨建设
+STR_NAME_RAIL_GG_MENU						:导轨建设
+STR_NAME_RAIL_GG_AUTOREPLACE					:导轨列车
+STR_NAME_RAIL_GG_NEW_ENGINE					:导轨列车
+
+STR_NAME_RAIL_MONO						:单轨
+STR_NAME_RAIL_MONO_TOOLBAR					:单轨建设
+STR_NAME_RAIL_MONO_MENU						:单轨建设
+STR_NAME_RAIL_MONO_AUTOREPLACE					:单轨列车
+STR_NAME_RAIL_MONO_NEW_ENGINE					:单轨列车
+
+STR_NAME_RAIL_MGLV						:磁悬浮
+STR_NAME_RAIL_MGLV_TOOLBAR					:磁悬浮建设
+STR_NAME_RAIL_MGLV_MENU						:磁悬浮建设
+STR_NAME_RAIL_MGLV_AUTOREPLACE					:磁悬浮列车
+STR_NAME_RAIL_MGLV_NEW_ENGINE					:磁悬浮列车
+
+STR_NAME_GDGR_ENGINE_1						:Grundingworth 'T600' (生物燃料)
+STR_NAME_GDGR_ENGINE_2						:Argyre Coop Hauler (生物燃料)
+STR_NAME_GDGR_ENGINE_3						:HellasWorks 'TM1' (生物燃料)
+STR_NAME_GDGR_ENGINE_4						:Turnkey Stag (生物燃料)
+STR_NAME_GDGR_ENGINE_5						:Grundingworth 'T1700i' (生物燃料)
+STR_NAME_GDGR_ENGINE_6						:HellasWorks 'B3x' (燃料电池)
+STR_NAME_GDGR_ENGINE_7						:Aclid. Eng. Grunt (燃料电池)
+STR_NAME_GDGR_ENGINE_8						:HellasWorks 'B4x' (生物燃料)
+STR_NAME_GDGR_ENGINE_9						:Argyre Coop 'GGT1' (燃料电池)
+STR_NAME_GDGR_ENGINE_10						:Turnkey Groundhog (燃料电池)
+
+STR_NAME_GGTRAIN_CARRIAGE_PAX					:殖民者车厢（加压）
+STR_NAME_GGTRAIN_CARRIAGE_PCONT					:集装箱车厢（加压）
+STR_NAME_GGTRAIN_CARRIAGE_CONT					:集装箱车厢
+STR_NAME_GGTRAIN_CARRIAGE_CHEM					:化学罐车
+STR_NAME_GGTRAIN_CARRIAGE_WATER					:水罐车
+STR_NAME_GGTRAIN_CARRIAGE_GAS					:压缩气体罐车
+STR_NAME_GGTRAIN_CARRIAGE_BULK1					:散货车厢
+STR_NAME_GGTRAIN_CARRIAGE_BULK2					:散货车厢（高容量）
+
+STR_NAME_MONO_ENGINE_1						:Turnkey 'A1' (生物燃料)
+STR_NAME_MONO_ENGINE_2						:MKS Mod0 (电力)
+STR_NAME_MONO_ENGINE_3						:HellasWorks GripX (电力)
+STR_NAME_MONO_ENGINE_4						:Aclid. Eng. 'A9' (电力)
+STR_NAME_MONO_ENGINE_5						:Turnkey 156 (电力)
+STR_NAME_MONO_ENGINE_6						:MKS pKX (生物燃料)
+STR_NAME_MONO_ENGINE_7						:Argyre Coop 'R2' (燃料电池)
+STR_NAME_MONO_ENGINE_8						:HellasWorks NRx2 (生物燃料)
+STR_NAME_MONO_ENGINE_9						:HellasWorks 8000 (燃料电池)
+STR_NAME_MONO_ENGINE_10						:Argyre Coop HST (燃料电池)
+
+STR_NAME_MONORAIL_CARRIAGE_PAX					:殖民者车厢（加压）
+STR_NAME_MONORAIL_CARRIAGE_PCONT				:集装箱车厢（加压）
+STR_NAME_MONORAIL_CARRIAGE_CONT					:集装箱车厢
+STR_NAME_MONORAIL_CARRIAGE_CHEM					:化学罐车
+STR_NAME_MONORAIL_CARRIAGE_WATER					:水罐车
+STR_NAME_MONORAIL_CARRIAGE_GAS					:压缩气体罐车
+STR_NAME_MONORAIL_CARRIAGE_BULK1					:散货车厢
+
+STR_NAME_MGLV_ENGINE_1						:HellasWorks 'A1' (电力)
+STR_NAME_MGLV_ENGINE_2						:Acild. Eng. 'Lev' (电力)
+STR_NAME_MGLV_ENGINE_3						:MKS '2A' (生物燃料)
+STR_NAME_MGLV_ENGINE_4						:HellasWorks 300 (电力)
+STR_NAME_MGLV_ENGINE_5						:Acild. Eng. '24' (生物燃料)
+STR_NAME_MGLV_ENGINE_6						:Argyre Coop MkIX (生物燃料)
+STR_NAME_MGLV_ENGINE_7						:MKS Mod1 (电力)
+STR_NAME_MGLV_ENGINE_8						:HellasWorks Px2 (生物燃料)
+STR_NAME_MGLV_ENGINE_9						:MKS Millenial (燃料电池)
+STR_NAME_MGLV_ENGINE_10						:Argyre Coop Express (电力)
+STR_NAME_MGLV_ENGINE_11						:HellasWorks Andromeda (燃料电池)
+
+STR_NAME_MAGLEV_CARRIAGE_PAX					:殖民者车厢（加压）
+STR_NAME_MAGLEV_CARRIAGE_PCONT					:集装箱车厢（加压）
+STR_NAME_MAGLEV_CARRIAGE_CONT					:集装箱车厢
+STR_NAME_MAGLEV_CARRIAGE_CHEM					:化学罐车
+STR_NAME_MAGLEV_CARRIAGE_WATER					:水罐车
+STR_NAME_MAGLEV_CARRIAGE_GAS					:压缩气体罐车
+STR_NAME_MAGLEV_CARRIAGE_BULK1					:散货车厢

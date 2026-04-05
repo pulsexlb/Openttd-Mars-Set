@@ -1,0 +1,6 @@
+VERSION        :noRev
+VERSION_STRING :noRev
+TITLE          :OpenGFX Mars objects noRev
+FILENAME       :ogfx-mars-obj.grf
+REPO_HASH      :
+NEWGRF_VERSION :0
